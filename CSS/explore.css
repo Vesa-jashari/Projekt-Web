@@ -4,7 +4,8 @@ body {
 
 .explore-section {
     text-align: center;
-    padding: 50px 0;
+    padding: 50px 0 60px;
+    
 }
 
 .explore-section h1 {
@@ -44,6 +45,11 @@ body {
     width: 100%;
     height: 250px;
     object-fit: cover;
+
+}
+
+.activities-section {
+    padding: 20px 0 50px
 }
 .activities-container {
     display: flex;
