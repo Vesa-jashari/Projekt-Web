@@ -1,0 +1,81 @@
+body {
+    background-color: #F4F4F4;
+}
+
+.explore-section {
+    text-align: center;
+    padding: 50px 0;
+}
+
+.explore-section h1 {
+    font-size: 35px;
+    margin-bottom: 10px;
+    color: #21273D;
+}
+
+.explore-section p {
+    font-size: 18px;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+.search input {
+    width: 400px;
+    padding:12px;
+    border: solid #ccc 1px;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+.search button {
+    padding: 12px 20px;
+    background-color: #E99A32;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.search button:hover {
+    background-color: #D9821F;
+}
+
+.activity-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+.activities-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.activity-card {
+    width: 35%;
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+.activity-info {
+    padding: 15px;
+}
+
+.activity-info h2{
+    color: #21273D;
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.activity-info p {
+    color: #555;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.activity-card:hover {
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.18);
+}
