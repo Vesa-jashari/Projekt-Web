@@ -29,29 +29,39 @@
             <div class="register-form">
 
                 <h1>Create Account</h1><br>
-                <p>Join UNPLANNED and discover new experiences!</p><br>
+                <p class="description">Join UNPLANNED and discover new experiences!</p><br>
 
                 <form action="" method="">
 
                     <label for="first-name">First Name: </label>
-                    <input type="text" name="first-name" placeholder="Full Name"><br><br>
+                    <input type="text" name="first-name" placeholder="Enter your Full Name"><br><br>
 
                     <label for="last-name">Last Name: </label>
-                    <input type="text" name="last-name" placeholder="Last Name"><br><br>
+                    <input type="text" name="last-name" placeholder="Enter your Last Name"><br><br>
 
                     <label for="email">Email: </label>
-                    <input type="email" name="email" placeholder="Email Adress"><br><br>
+                    <input type="email" name="email" placeholder=" Enter Email Adress"><br><br>
 
                     <label for="password">Password: </label>
-                    <input type="password" name="password" placeholder="Password"><br><br>
+                    <input type="password" name="password" placeholder="Type your Password"><br><br>
+
+                    <label for="password-confirmation">Confirm Password: </label>
+                    <input type="password" name="password-confirmation" placeholder="Confirm Password"><br><br>
 
                     <label for="gender">Gender: </label>
-                    <input type="radio" name="gender"> Female
-                    <input type="radio" name="gender"> Male
-                    <input type="radio" name="gender"> Other
+                    
+                    <label class="gender-option">
+                    <input type="radio" name="gender"> Female </label>
+                   
+                    <label class="gender-option">
+                    <input type="radio" name="gender"> Male</label>
+                    
+                    <label class="gender-option">
+                    <input type="radio" name="gender"> Other</label>
+                    
                     <br><br>
 
-                    <p>Select your city</p><br>
+                    <p class="city">Select your city</p>
                     <select name="city">
                         <option value="Prishtine">Prishtine</option>
                         <option value="mitrovica">Mitrovice</option>
@@ -60,9 +70,18 @@
                         <option value="gjakove">Gjakove</option>
                         <option value="peje">Peje</option>
                         <option value="prizren">Prizren</option>
+  
+                    </select><br><br>
 
-                        
-                    </select>
+                    
+                    <input type="checkbox" name="terms" required> I agree to the Terms & Conditions
+                    <br><br>
+                    <button type="submit">Create Account</button>
+                    <br><br>
+
+                    <p class="login-link">Already have an account?
+                    <a href="login.html">Login</a>
+                     </p>
 
                 </form>
 
