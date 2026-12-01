@@ -4,13 +4,14 @@
     background-color: #FFD9A8;
     border: solid #E99A32 2px;
     border-radius: 10px;
-    width: 600px;
+    width: 500px;
     margin: 40px auto;
     padding: 40px;
+   
 }
 
 body{
-    background-color:  #F4F4F4
+    background: linear-gradient(135deg, #10172D, #34466D, #21273D);
 }
 
 .register-form h1 {
@@ -24,6 +25,33 @@ body{
     color: #666;
     font-size: 18px;
     text-align: center;
+}
+
+.full-name {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+}
+.first-name {
+    flex: 1;
+}
+
+.last-name {
+    flex:1;
+}
+
+.password {
+    display: flex;
+    justify-content: space-between;
+    gap:15px;
+}
+
+.pass {
+    flex:1;
+}
+
+.pass-confirm {
+    flex: 1;
 }
 
 .register-form input[type="text"],
@@ -41,7 +69,7 @@ body{
     font-size: 16px;
     color: #21273D;
     font-weight: bold;
-    margin-bottom: 5px;
+    margin-bottom: 3px;
 }
 
 .register-form input[type="radio"] {

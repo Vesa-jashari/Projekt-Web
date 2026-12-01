@@ -33,31 +33,44 @@
 
                 <form action="" method="">
 
-                    <label for="first-name">First Name: </label>
-                    <input type="text" name="first-name" placeholder="Enter your Full Name"><br><br>
+                    <div class="full-name">
+                        <div class="first-name">
+                            <label for="first-name">First Name: </label>
+                            <input type="text" name="first-name" placeholder="Enter your Full Name"><br><br>
+                        </div>
 
-                    <label for="last-name">Last Name: </label>
-                    <input type="text" name="last-name" placeholder="Enter your Last Name"><br><br>
+                        <div class="last-name">
+                            <label for="last-name">Last Name: </label>
+                            <input type="text" name="last-name" placeholder="Enter your Last Name"><br><br>
+                        </div>
+                    </div>
 
-                    <label for="email">Email: </label>
-                    <input type="email" name="email" placeholder=" Enter Email Adress"><br><br>
-
-                    <label for="password">Password: </label>
-                    <input type="password" name="password" placeholder="Type your Password"><br><br>
-
-                    <label for="password-confirmation">Confirm Password: </label>
-                    <input type="password" name="password-confirmation" placeholder="Confirm Password"><br><br>
-
-                    <label for="gender">Gender: </label>
+                        <label for="email">Email: </label>
+                        <input type="email" name="email" placeholder=" Enter Email Adress"><br><br>
                     
-                    <label class="gender-option">
-                    <input type="radio" name="gender"> Female </label>
+                    <div class="password">
+
+                        <div class="pass">
+                            <label for="password">Password: </label>
+                            <input type="password" name="password" placeholder="Type your Password"><br><br>
+                        </div>
+
+                        <div class="pass-confirm">
+                            <label for="password-confirmation">Confirm Password: </label>
+                            <input type="password" name="password-confirmation" placeholder="Confirm Password"><br><br>
+                        </div>
+                    </div>
+
+                        <label for="gender">Gender: </label>
+
+                        <label class="gender-option">
+                        <input type="radio" name="gender"> Female </label>
                    
-                    <label class="gender-option">
-                    <input type="radio" name="gender"> Male</label>
+                        <label class="gender-option">
+                        <input type="radio" name="gender"> Male</label>
                     
-                    <label class="gender-option">
-                    <input type="radio" name="gender"> Other</label>
+                        <label class="gender-option">
+                        <input type="radio" name="gender"> Other</label>
                     
                     <br><br>
 
@@ -74,7 +87,7 @@
                     </select><br><br>
 
                     
-                    <input type="checkbox" name="terms" required> I agree to the Terms & Conditions
+                    <input type="checkbox" name="terms" required> I agree to the <a href="">Terms & Conditions</a>
                     <br><br>
                     <button type="submit">Create Account</button>
                     <br><br>
