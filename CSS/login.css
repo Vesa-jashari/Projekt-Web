@@ -1,0 +1,112 @@
+.login-section{
+    display:flex;
+    justifiy-content: center;
+    background-color: #FFD9A8;
+    border: solid #E99A32 2px;
+    border-radius: 10px;
+    width: 500px;
+    margin: 40px auto;
+    padding: 40px;
+}
+
+
+body{
+    background: linear-gradient(135deg, #10172D, #34466D, #21273D);
+}
+
+
+.login-form{
+    width: 100%;
+}
+
+
+.login-form h1{
+    color: #21273D;
+    font-size: 35px;
+    text-align: center;
+    font-weight: bold;
+}
+
+
+.description{
+    color: #666;
+    font-size: 18px;
+    text-align: center;
+}
+
+
+.login-form label{
+    display: block;
+    font-size: 16px;
+    color: #21273D;
+    font-weight: bold;
+    margin-bottom: 3px;
+}
+
+
+.login-form input[type="email"],
+.login-form input[type="password"]{
+    width: 100%;
+    padding: 10px;
+    border: solid #b0b0b0 1px;
+    border-radius: 5px;
+    box-sizing: border-box;
+    margin-bottom: 20px;
+}
+
+
+.remember-forgot{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom; 20px;
+}
+
+
+label.remember-option{
+    display: inline-block;
+    font-weight: normal;
+    margin-bottom: 0;
+}
+
+
+.login-form input[type="checkbox"]{
+    margin-right: 5px;
+    cursor: pointer;
+}
+
+
+button{
+    width: 100%;
+    padding: 10px;
+    background-color: #e7a651;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+
+button:hover{
+    color: white;
+    background-color: #E99A32;
+}
+
+
+.register-link{
+    font-size: 18px;
+}
+
+
+p a,
+.remember-forgot a {
+    text-decoration: none;
+    color: #E99A32;
+}
+
+
+p a:hover,
+>.remember-forgot a:hover {
+    color: #C87916;
+}
