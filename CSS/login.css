@@ -1,6 +1,14 @@
+body{
+    background: linear-gradient(135deg, #10172D, #34466D, #21273D);
+    main-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+
 .login-section{
-    display:flex;
-    justifiy-content: center;
+    display: flex;
+    justify-content: center;
     background-color: #FFD9A8;
     border: solid #E99A32 2px;
     border-radius: 10px;
@@ -10,21 +18,16 @@
 }
 
 
-body{
-    background: linear-gradient(135deg, #10172D, #34466D, #21273D);
-}
-
-
-.login-form{
+.login-form {
     width: 100%;
 }
 
-
-.login-form h1{
+.login-form h1 {
     color: #21273D;
     font-size: 35px;
     text-align: center;
     font-weight: bold;
+    margin: 0 0 15px;
 }
 
 
@@ -32,10 +35,11 @@ body{
     color: #666;
     font-size: 18px;
     text-align: center;
+    margin: 0 0 30px;
 }
 
 
-.login-form label{
+.login-form label {
     display: block;
     font-size: 16px;
     color: #21273D;
@@ -51,7 +55,7 @@ body{
     border: solid #b0b0b0 1px;
     border-radius: 5px;
     box-sizing: border-box;
-    margin-bottom: 20px;
+    margin-bottom: 25px;
 }
 
 
@@ -59,19 +63,19 @@ body{
     display: flex;
     justify-content: space-between;
     align-items: center;
-    margin-bottom; 20px;
+    margin-bottom: 25px;
 }
 
 
 label.remember-option{
     display: inline-block;
-    font-weight: normal;
+    font-weight; normal;
     margin-bottom: 0;
 }
 
 
 .login-form input[type="checkbox"]{
-    margin-right: 5px;
+    margin-right:5px;
     cursor: pointer;
 }
 
@@ -84,29 +88,59 @@ button{
     border: none;
     border-radius: 5px;
     font-size: 18px;
-    margin-bottom: 5px;
+    margin-bottom: 20px;
 }
 
 
 button:hover{
-    color: white;
+    color:white;
     background-color: #E99A32;
 }
 
 
 .register-link{
     font-size: 18px;
+    margin:0;
 }
 
 
 p a,
-.remember-forgot a {
+.remember-forgot a{
     text-decoration: none;
     color: #E99A32;
 }
 
 
 p a:hover,
->.remember-forgot a:hover {
+.remember-forgot a:hover{
+    color: #C87916
+}
+
+
+/* Footer */
+.login-footer{
+    margin-top: auto;
+    padding: 25px 20px;
+    background-color: #21273D;
+    text-align: center;
+    color: #FFD9A8;
+}
+
+
+.login-footer p {
+    margin: 0 0 12px;
+    font-size: 16px;
+}
+
+
+.footer-links a{
+    color: #E99A32;
+    text-decoration: none;
+    margin: 0 12px;
+    font-size: 16px;
+}
+
+
+.footer-links a:hover{
     color: #C87916;
 }
