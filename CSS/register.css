@@ -124,6 +124,64 @@ p a {
     
 }
 p a:hover {
-    color: #C87916;
-    
+    color: #C87916;    
+}
+
+@media (max-width: 900px) {
+
+    .register-section {
+        width: 75%;
+        padding: 30px;
+    }
+
+    .register-form {
+        width: 100%;
+    }
+
+    .register-form h1 {
+        font-size: 28px;
+    }
+
+}
+@media (max-width: 600px) {
+
+    .register-section {
+        width: 95%;
+        padding: 20px 15px;
+        margin: 25px auto;
+    }
+
+    .register-form {
+        width: 100%;
+    }
+
+    .register-form h1 {
+        font-size: 24px;
+    }
+
+    .description {
+        font-size: 15px;
+    }
+
+    .full-name,
+    .password {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .register-form input[type="text"],
+    .register-form input[type="email"],
+    .register-form input[type="password"],
+    .register-form select {
+        width: 100%;
+    }
+
+    .register-form button {
+        width: 100%;
+    }
+
+    .login-link {
+        font-size: 15px;
+    }
+
 }

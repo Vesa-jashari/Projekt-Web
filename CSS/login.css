@@ -1,6 +1,6 @@
 body{
     background: linear-gradient(135deg, #10172D, #34466D, #21273D);
-    main-height: 100vh;
+    min-height: 100vh;
     display: flex;
     flex-direction: column;
 }
