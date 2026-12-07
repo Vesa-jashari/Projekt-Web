@@ -58,3 +58,27 @@
     background-color: #D88720;
     color: white !important;
 }
+
+
+.footer {
+    background-color: #21273D;
+    text-align: center;
+    padding: 25px;
+    color: white;
+}
+
+.footer h2 {
+    color: #E99A32;
+    margin-bottom: 10px;
+}
+
+.footer p {
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.footer .copyright {
+    color: #aaa;
+    font-size: 13px;
+    margin-top: 15px;
+}
