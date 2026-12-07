@@ -1,7 +1,145 @@
+.hero-section {
+    padding: 40px 0 100px;
+}
+
+.slider {
+    width: 80%;
+    height: 400px;
+    margin: auto;
+    position: relative;
+}
+
 .slide {
     display: none;
+    text-align: center;
 }
 
 .slide.active {
     display: block;
+}
+
+.slide img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.slide-content {
+    text-align: center;
+    padding: 15px;
+}
+
+.slide-content h1 {
+    color: #21273D;
+    font-size: 28px;
+}
+
+.slide-content p {
+    color: #555;
+    font-size: 16px;
+}
+
+.slide-content a {
+    display: inline-block;
+    background-color: #E99A32;
+    color: white;
+    padding: 13px 28px;
+    text-decoration: none;
+    font-size: 16px;
+    border-radius: 6px;
+    margin-top: 10px;
+}
+
+.slide-content a:hover {
+    background-color: #21273D;
+}
+
+.prev, .next {
+    position: absolute;
+    top: 45%;
+    background-color: #21273D;
+    color: white;
+    border: none;
+    padding: 12px;
+    cursor: pointer;
+}
+
+.prev {
+    left: 10px;
+}
+
+.next {
+    right: 10px;
+}
+
+.categories-section {
+    text-align: center;
+    padding: 60px 30px;
+    
+}
+
+.categories-section h2 {
+    color: #21273D;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.categories-section p {
+    color: #555;
+    margin-bottom: 25px;
+}
+
+.categories-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+   
+}
+
+.category-card {
+    background-color: white;
+    width: 250px;
+    padding: 25px;
+    border-radius: 10px;
+    background-color: #E8ECF3;
+}
+
+.category-card h3 {
+    color: #21273D;
+    margin-bottom: 10px;
+}
+
+.category-card p {
+    color: #555;
+}
+
+.category-card:hover {
+    background-color: #FFD9A8;
+}
+
+.view-categories {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 20px;
+    background-color: #E99A32;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.home-aside {
+    background-color: #21273D;
+    color: white;
+    padding: 25px;
+    margin: 50px auto;
+    width: 70%;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.home-aside a {
+    color: #E99A32;
+    text-decoration: none;
+    font-weight: bold;
 }
