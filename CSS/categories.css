@@ -1,18 +1,23 @@
 body{
-    background: linear-gradient(135deg, #10172D, #34466D, #21273D);
+    background: #ffffff;
     main-height: 100vh;
+    display: flex;
+    flex-direction: column;
 }
 
 
 .categories-page {
+    flex: 1;
+    width: 100%;
     max-width: 1100px;
     margin: 40px auto;
     padding: 0 20px;
+    box-sizing: border-box;
 }
 
 
 .categories-page .page-title {
-    color: white;
+    color:#21273D;
     font-size: 35px;
     text-align: center;
     margin-bottom: 10px;
@@ -20,7 +25,7 @@ body{
 
 
 .categories-page .page-subtitle {
-    color: #FFD9A8;
+    color: #666;
     font-size: 22px;
     text-align: center;
     margin-bottom: 50px;
@@ -30,7 +35,7 @@ body{
 .categories-page .category-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 60px 30px;
+    gap: 30px;
 }
 
 
@@ -38,50 +43,87 @@ body{
     display: flex;
     align-items: center;
     gap: 20px;
+    padding: 25px;
+    background-color: #E6E8EC;
+    border: 2px solid transparent;
+    border-radius: 12px;
+    transition: transform 0.3s, border-color 0.3s, box-shadow 0.3s;
 }
 
-/* Foto rrumbullake, 100x100*/
+
+.categories-page .category-item:hover {
+    transform:translateY(-4px);
+    border-color: #E99A32;
+    box-shadow: 0 8px 18px rgba(33, 39, 61, 0.15);
+}
+
+
 .categories-page .category-item .category-img {
-    width: 100px;
-    height: 100px;
-    min-width: 100px;
-    max-width: 100px;
-    border-radius: 50%;
-    object-fit: cover;
-    border: 2px solid white;
-    flex-shrink: 0;
+   width: 130px;
+   height: 130px;
+   min-width: 130px;
+   max-width: 130px;
+   border-radius: 50%;
+   object-fit: cover;
+   border: 2px solid #21273D;
+   flex-shrink: 0;
 }
 
 
 .categories-page .category-info {
-    flex: 1;
+   flex: 1;
 }
-
-
+\
 .categories-page .category-name {
-    color: white;
+    color: #21273D;
     font-size: 20px;
-    font-weight: bold;
-    text-decoration: none;
+   font-weight: bold;
+   text-decoration: none;
 }
-
 
 .categories-page .category-name:hover {
-    color: #E99A32;
+   color: #E99A32;
 }
-/*Teksti del vetem me hover*/
+
+
 .categories-page .category-list {
-    color: #FFD9A8;
+    color:#666;
     font-size: 14px;
     margin: 8px 0 0;
-    opacity: 0;
 }
 
-.categories-page .category-item:hover .category-list{
-    opacity: 1;
+
+.site-footer {
+    background-color: #21273D;
+    padding: 35px 20px;
+    text-align: center;
+    width: 100%;
+    box-sizing: border-box;
 }
 
-/* Ekrane me te vogla */
+
+.site-footer .footer-logo {
+    color: #E99A32;
+    font-size: 28px;
+    font-weight: bold;
+    margin: 0 0 12px;
+}
+
+
+.site-footer .footer-tagline {
+    color: #b0b0b0;
+    font-size: 16px;
+    margin: 0 0 12px;
+}
+
+
+.site-footer .footer-copy{
+    color: #b0b0b0;
+    font-size: 14px;
+    margin: 0;
+}
+
+
 @media (max-width: 900px) {
     .categories-page .category-grid {
         grid-template-columns: repeat(2, 1fr);
