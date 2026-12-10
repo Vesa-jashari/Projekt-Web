@@ -1,6 +1,6 @@
 body{
     background: #ffffff;
-    main-height: 100vh;
+    min-height: 100vh;
     display: flex;
     flex-direction: column;
 }
@@ -34,8 +34,12 @@ body{
 
 .categories-page .category-grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 30px;
+    width: 100px%;
+    margin: 0 auto;
+    padding: 0;
+    box-sizing: border-box;
 }
 
 
@@ -72,8 +76,9 @@ body{
 
 .categories-page .category-info {
    flex: 1;
+   min-width: 0;
 }
-\
+
 .categories-page .category-name {
     color: #21273D;
     font-size: 20px;
@@ -90,6 +95,7 @@ body{
     color:#666;
     font-size: 14px;
     margin: 8px 0 0;
+    overflow-wrap: anywhere;
 }
 
 
@@ -111,7 +117,7 @@ body{
 
 
 .site-footer .footer-tagline {
-    color: #b0b0b0;
+    color: #ffffff;
     font-size: 16px;
     margin: 0 0 12px;
 }
@@ -126,13 +132,13 @@ body{
 
 @media (max-width: 900px) {
     .categories-page .category-grid {
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: repeat(2, minmax (0, 1fr));
     }
 }
 
 
-@media (max-width: 600px){
-    .categories-page .category-grid{
-        grid-template-columns: 1fr;
+@media (max-width: 600px) {
+    .categories-page .category-grid {
+        grid-template-columns: minmax (0, 1fr);
     }
 }
