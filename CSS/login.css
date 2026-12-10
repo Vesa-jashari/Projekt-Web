@@ -6,21 +6,22 @@ body{
 }
 
 
-.login-section{
-    display: flex;
-    justify-content: center;
-    background-color: #FFD9A8;
-    border: solid #E99A32 2px;
-    border-radius: 10px;
-    width: 500px;
-    margin: 40px auto;
-    padding: 40px;
+.login-section {
+   display: flex;
+   justify-content: center;
+   background-color: #FFD9A8;
+   border: solid #E99A32 2px;
+   border-radius: 10px;
+   width: 500px;
+   margin: 40px auto;
+   padding: 40px;
 }
 
 
 .login-form {
     width: 100%;
 }
+
 
 .login-form h1 {
     color: #21273D;
@@ -69,7 +70,7 @@ body{
 
 label.remember-option{
     display: inline-block;
-    font-weight; normal;
+    font-weight: normal;
     margin-bottom: 0;
 }
 
@@ -117,7 +118,6 @@ p a:hover,
 }
 
 
-/* Footer */
 .login-footer{
     margin-top: auto;
     padding: 25px 20px;
