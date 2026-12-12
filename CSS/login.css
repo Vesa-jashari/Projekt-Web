@@ -32,7 +32,8 @@ body{
 }
 
 
-.description{
+.description,
+.login-form h1 + p {
     color: #666;
     font-size: 18px;
     text-align: center;
@@ -114,33 +115,46 @@ p a,
 
 p a:hover,
 .remember-forgot a:hover{
-    color: #C87916
-}
-
-
-.login-footer{
-    margin-top: auto;
-    padding: 25px 20px;
-    background-color: #21273D;
-    text-align: center;
-    color: #FFD9A8;
-}
-
-
-.login-footer p {
-    margin: 0 0 12px;
-    font-size: 16px;
-}
-
-
-.footer-links a{
-    color: #E99A32;
-    text-decoration: none;
-    margin: 0 12px;
-    font-size: 16px;
-}
-
-
-.footer-links a:hover{
     color: #C87916;
+}
+
+
+.site-footer {
+    margin-top: auto;
+    background-color: #21273D;
+    padding: 35px 20px;
+    text-align: center;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+
+.site-footer .footer-logo {
+    color: #E99A32;
+    font-size: 28px;
+    font-weight: bold;
+    margin: 0 0 12px;
+}
+
+
+.site-footer .footer-tagline {
+    color: #ffffff;
+    font-size: 16px;
+    margin: 0 0 12px;
+}
+
+
+.site-footer .footer-copy {
+    color: #b0b0b0;
+    font-size: 14px;
+    margin: 0;
+}
+
+
+@media (max-width: 560px) {
+    .login-section {
+        width: 90%;
+        padding: 25px;
+        box-sizing: border-box;
+    }
 }
