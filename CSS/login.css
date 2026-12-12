@@ -167,4 +167,27 @@ p a,
         padding: 25px;
         box-sizing: border-box;
     }
+
+
+    .login-form h1 {
+        font-size: 28px;
+    }
+
+
+    .remember-forgot {
+        flex-wrap: wrap;
+        gap: 10px;
+        font-size: 15px;
+    }
+
+
+    label.remember-option {
+        white-space: nowrap;
+    }
+
+
+    .remember-forgot a {
+        white-space: nowrap;
+        margin-left: auto;
+    }
 }
