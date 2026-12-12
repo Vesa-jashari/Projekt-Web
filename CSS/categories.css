@@ -155,3 +155,10 @@ body{
         max-width: 100px;
     }
 }
+
+@media (max-width: 400px) {
+    .categories-page .category-item {
+        flex-direction: column;
+        text-align: center;
+    }
+}
