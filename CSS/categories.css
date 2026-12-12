@@ -139,7 +139,7 @@ body{
 
 @media (max-width: 600px) {
     .categories-page .category-grid {
-        grid-template-columns: minmax (0, 1fr);
+        grid-template-columns: minmax(0, 1fr);
     }
 
 
