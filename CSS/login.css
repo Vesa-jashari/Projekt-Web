@@ -106,16 +106,26 @@ button:hover{
 }
 
 
-p a,
-.remember-forgot a{
+p a{
     text-decoration: none;
     color: #E99A32;
 }
 
 
-p a:hover,
-.remember-forgot a:hover{
+p a:hover{
     color: #C87916;
+}
+
+
+p a,
+.remember-forgot a{
+    color: #551A8B;
+    text-decoration: underline;
+}
+
+
+.remember-forgot a:hover{
+    color: #3d1264;
 }
 
 
