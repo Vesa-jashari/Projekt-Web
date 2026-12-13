@@ -36,28 +36,33 @@
                     <div class="full-name">
                         <div class="first-name">
                             <label for="first-name">First Name: </label>
-                            <input type="text" name="first-name" placeholder="Enter your Full Name"><br><br>
+                            <input type="text" id="first-name" name="first-name" placeholder="Enter your Full Name"><br><br>
+                            <p id="first-name-error"></p>
                         </div>
 
                         <div class="last-name">
                             <label for="last-name">Last Name: </label>
-                            <input type="text" name="last-name" placeholder="Enter your Last Name"><br><br>
+                            <input type="text" id="last-name" name="last-name" placeholder="Enter your Last Name"><br><br>
+                            <p id="last-name-error"></p>
                         </div>
                     </div>
 
                         <label for="email">Email: </label>
-                        <input type="email" name="email" placeholder=" Enter Email Adress"><br><br>
+                        <input type="email" id="email" name="email" placeholder=" Enter Email Adress"><br><br>
+                        <p id="email-error"></p>
                     
                     <div class="password">
 
                         <div class="pass">
                             <label for="password">Password: </label>
-                            <input type="password" name="password" placeholder="Type your Password"><br><br>
+                            <input type="password" id="password" name="password" placeholder="Type your Password"><br><br>
+                            <p id="password-error"></p>
                         </div>
 
                         <div class="pass-confirm">
                             <label for="password-confirmation">Confirm Password: </label>
-                            <input type="password" name="password-confirmation" placeholder="Confirm Password"><br><br>
+                            <input type="password" id="password-confirmation" name="password-confirmation" placeholder="Confirm Password"><br><br>
+                            <p id="confirm-error"></p>
                         </div>
                     </div>
 
@@ -87,9 +92,11 @@
                     </select><br><br>
 
                     
-                    <input type="checkbox" name="terms" required> I agree to the <a href="">Terms & Conditions</a>
+                    <input type="checkbox" id="terms" name="terms" required> I agree to the <a href="">Terms & Conditions</a>
+                    <p id="terms-error"></p>
                     <br><br>
-                    <button type="submit">Create Account</button>
+
+                    <button type="submit" id="register-submit">Create Account</button>
                     <br><br>
 
                     <p class="login-link">Already have an account?
@@ -111,6 +118,6 @@
     </p>
 </footer>
 
-
+<script src="../JS/validimi-register.js"></script>
 </body>
 </html>

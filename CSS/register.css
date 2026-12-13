@@ -127,6 +127,18 @@ p a:hover {
     color: #C87916;    
 }
 
+#first-name-error,
+#last-name-error,
+#email-error,
+#password-error,
+#confirm-error,
+#terms-error {
+    color: red;
+    font-size: 13px;
+    margin-top: 2px;
+    margin-bottom: 5px;
+}
+
 @media (max-width: 900px) {
 
     .register-section {
